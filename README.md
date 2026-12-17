@@ -1,0 +1,131 @@
+﻿# SharePlate - Smart Food Redistribution Platform
+
+SharePlate is a full-stack web application designed to reduce food waste by connecting food donors with NGOs and volunteers. It helps redistribute surplus food to people in need through a structured donation, claiming, and delivery process.
+
+## Features
+
+### User Roles
+- **Donor:** Register, log in, and create food donations.
+- **NGO:** Browse available donations and claim food.
+- **Volunteer:** Accept delivery assignments and verify pickups and deliveries.
+- **Admin:** Backend support for admin account initialization and administration.
+
+### Core Functionality
+- Secure user registration and login.
+- Role-based dashboards and access control.
+- Food donation management.
+- NGO donation claiming.
+- Volunteer delivery acceptance.
+- OTP-based pickup and delivery verification.
+- MySQL database integration.
+- JWT authentication and BCrypt password encryption.
+
+## Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | React, Vite, JavaScript, CSS |
+| Backend | Java, Spring Boot |
+| Database | MySQL |
+| Authentication | Spring Security, JWT, BCrypt |
+| Build Tools | Maven, npm |
+| Version Control | Git, GitHub |
+
+## Project Structure
+
+```text
+SharePlate/
+â”œâ”€â”€ backend/
+â”‚   â”œâ”€â”€ src/
+â”‚   â”œâ”€â”€ pom.xml
+â”‚   â””â”€â”€ mvnw
+â”œâ”€â”€ frontend/
+â”‚   â”œâ”€â”€ public/
+â”‚   â”œâ”€â”€ src/
+â”‚   â”œâ”€â”€ package.json
+â”‚   â””â”€â”€ vite.config.js
+â”œâ”€â”€ .gitignore
+â””â”€â”€ README.md
+```
+
+## Prerequisites
+
+- Java 25 or compatible configured Java environment
+- Maven
+- Node.js and npm
+- MySQL 8+
+
+## Setup and Installation
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd SharePlate
+```
+
+### 2. Configure MySQL
+
+Create the database:
+
+```sql
+CREATE DATABASE shareplate_db;
+```
+
+### 3. Configure Backend Environment Variables
+
+Set the following environment variables before starting the backend:
+
+- `DB_PASSWORD` - MySQL password
+- `JWT_SECRET` - Secure Base64-encoded JWT signing secret (at least 256 bits)
+- `ADMIN_NAME` - Optional admin name
+- `ADMIN_EMAIL` - Optional admin email
+- `ADMIN_PASSWORD` - Optional admin password
+
+Admin initialization is skipped if admin credentials are not configured.
+
+### 4. Run the Backend
+
+```bash
+cd backend
+mvn spring-boot:run
+```
+
+Backend runs at:
+
+`http://localhost:8081`
+
+### 5. Run the Frontend
+
+Open another terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open the Vite URL displayed in your terminal, usually:
+
+`http://localhost:5173`
+
+## Security
+
+- Passwords are hashed using BCrypt.
+- JWT-based stateless authentication.
+- Role-based authorization.
+- Sensitive credentials are supplied through environment variables and should not be committed.
+
+## Future Enhancements
+
+- Location-based donation discovery.
+- Advanced food-to-NGO matching.
+- Analytics and impact dashboards.
+- Notifications for donation and delivery updates.
+- Deployment and cloud database integration.
+
+## Author
+
+**Sreya Mary Thomas**  
+B.Tech - Computer Science and Engineering  
+SRM Institute of Science and Technology
