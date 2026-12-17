@@ -159,6 +159,26 @@ Open the Vite URL displayed in your terminal, usually:
 - Notifications for donation and delivery updates.
 - Deployment and cloud database integration.
 
+## Application Screenshots
+
+### 1. Homepage
+![SharePlate Homepage](screenshots/01-homepage.png)
+
+### 2. Donation Posted
+![Donation Posted](screenshots/02-donation-posted.png)
+
+### 3. Post Donation Form
+![Post Donation](screenshots/03-post-donation.png)
+
+### 4. NGO Dashboard
+![NGO Dashboard](screenshots/04-ngo-dashboard.png)
+
+### 5. Volunteer Dashboard
+![Volunteer Dashboard](screenshots/05-volunteer-dashboard.png)
+
+### 6. Completed Delivery
+![Completed Delivery](screenshots/06-delivery-completed.png)
+
 ## Author
 
 **Sreya Mary Thomas**  
