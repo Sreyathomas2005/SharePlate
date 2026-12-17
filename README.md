@@ -20,6 +20,41 @@ SharePlate is a full-stack web application designed to reduce food waste by conn
 - MySQL database integration.
 - JWT authentication and BCrypt password encryption.
 
+## How to Use SharePlate
+
+### 1. Donor – Post a Food Donation
+1. Register or log in using a DONOR account.
+2. Open the donor dashboard.
+3. Select the option to add a food donation.
+4. Enter the food name, description, quantity, unit, pickup address, city, and expiry time.
+5. Submit the donation.
+6. Track your posted donations and their status.
+
+### 2. NGO – Browse and Claim Donations
+1. Register or log in using an NGO account.
+2. Open the NGO dashboard.
+3. Browse available food donations.
+4. Select a suitable donation.
+5. Claim the donation.
+6. Track your claimed donations.
+
+### 3. Volunteer – Accept and Complete Deliveries
+1. Register or log in using a VOLUNTEER account.
+2. Open the volunteer dashboard.
+3. View available delivery assignments.
+4. Accept a delivery.
+5. Collect the food from the donor.
+6. Verify pickup using the pickup OTP.
+7. Deliver the food to the NGO and verify delivery using the delivery OTP.
+8. Complete the delivery process.
+
+### 4. Admin
+The application includes backend admin functionality for initializing an administrator account through environment variables. Admin access can be configured separately.
+
+## Complete Workflow
+
+**Donor posts food → NGO claims donation → Volunteer accepts delivery → Pickup OTP verification → Delivery OTP verification → Delivery completed.**
+
 ## Technology Stack
 
 | Layer | Technologies |
