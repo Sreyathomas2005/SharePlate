@@ -68,20 +68,19 @@ The application includes backend admin functionality for initializing an adminis
 
 ## Project Structure
 
-```text
 SharePlate/
-â”œâ”€â”€ backend/
-â”‚   â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ pom.xml
-â”‚   â””â”€â”€ mvnw
-â”œâ”€â”€ frontend/
-â”‚   â”œâ”€â”€ public/
-â”‚   â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ package.json
-â”‚   â””â”€â”€ vite.config.js
-â”œâ”€â”€ .gitignore
-â””â”€â”€ README.md
-```
+├── backend/
+│   ├── src/
+│   ├── pom.xml
+│   └── mvnw
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   ├── package.json
+│   └── vite.config.js
+├── screenshots/
+├── .gitignore
+└── README.md
 
 ## Prerequisites
 
